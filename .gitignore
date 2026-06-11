@@ -1,0 +1,9 @@
+# Ignore compiled binaries and object files
+*.exe
+*.o
+*.out
+*.obj
+library_system
+
+# Ignore IDE folders
+.vscode/
